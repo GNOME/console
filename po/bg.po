@@ -44,7 +44,7 @@ msgstr "Нов подпрозорец"
 #: data/org.gnome.Console.gschema.xml.in:66
 msgid "Bypass the ‘Close Tab?’ or ‘Close Window?’ dialogues"
 msgstr ""
-"Пропускане на прозорчетата за  „Затваряне на подпрозореца?“ или „Затваряне "
+"Пропускане на прозорчетата за „Затваряне на подпрозореца?“ или „Затваряне "
 "на прозореца?“"
 
 #: data/org.gnome.Console.metainfo.xml.in.in:9 src/kgx-about.c:102
@@ -397,7 +397,7 @@ msgid ""
 "The link “<a href=\"%s\">%s</a>” uses the protocol “%s”, for which no apps "
 "are installed."
 msgstr ""
-"Връзката „<a href='%s'>%s</a>” използва протокола „%s”, за който няма "
+"Връзката „<a href='%s'>%s</a>“ използва протокола „%s“, за който няма "
 "инсталирани програми."
 
 #: src/kgx-terminal.c:373
@@ -407,14 +407,14 @@ msgid ""
 "An unexpected error occurred whilst opening the link “<a href=\"%s\">%s</"
 "a>”. Please include the following information if you report the error."
 msgstr ""
-"Неочаквана грешка при отварянето на връзката „<a href='%s'>%s</a>”. Включете "
+"Неочаквана грешка при отварянето на връзката „<a href='%s'>%s</a>“. Включете "
 "следната информация, когато докладвате грешката."
 
 #: src/kgx-terminal.c:421
 #, c-format
 msgctxt "spad-message"
 msgid "The link “<a href=\"%s\">%s</a>” is malformed."
-msgstr "Лошо Форматирана връзка: „<a href=%s'>%s</a>”."
+msgstr "Лошо форматирана връзка: „<a href='%s'>%s</a>“."
 
 #: src/kgx-terminal.c:440
 #, c-format
@@ -425,9 +425,9 @@ msgid ""
 "\n"
 "This device is “%s” and the location is on “%s”."
 msgstr ""
-"Връзката „<a href='%s'>%s</a>” сочи към местоположение на друго устройство.\n"
+"Връзката „<a href='%s'>%s</a>“ сочи към местоположение на друго устройство.\n"
 "\n"
-"Това устройство е „%s”, а мястото е на „%s”."
+"Това устройство е „%s“, а мястото е на „%s“."
 
 #: src/kgx-terminal.c:511
 msgctxt "toast-message"
